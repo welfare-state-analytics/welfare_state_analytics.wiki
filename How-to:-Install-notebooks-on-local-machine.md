@@ -26,7 +26,6 @@ Git is the tool used to download the project source code. The code can be downlo
 #### MacOS
 You can download and install (double-click) the [MacOS package](https://nodejs.org/dist/v12.16.1/node-v12.16.1.pkg) from the nodejs.org web site.
 
-```
 #### Windows
 Simply download and run the [Windows installer](https://nodejs.org/dist/v12.16.1/node-v12.16.1-x64.msi) from the nodejs.org web site.
 
@@ -38,4 +37,25 @@ Use `git`to download the latest source code for WeStAc. First decide where to pu
 1. Run `git clone https://github.com/humlab/welfare_state_analytics.git'
 1. Run `cd welfare_state_analytics`
 1. Run `pipenv install`
+1. Run 'jupyter lab build`
 
+### Run WeStAc in Jupyter Lab
+
+1. Open a terminal
+1. Go to the `welfare_state_analytics` folder:
+```sh
+MacOS: cd ~/Documents/source/welfare_state_analytics
+Windows: cd %HOMEPATH%\Documents\source\welfare_state_analytics
+```
+1. Run `pipenv shell`
+1. Run 'jupyter lab .`
+
+### Archived instructions:
+On MacOS, you can as an alternative you can install Node using `HomeBrew`.
+1. Install `HomeBrew`:
+```sh
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+2. Install `Node`:
+```sh
+brew install node
