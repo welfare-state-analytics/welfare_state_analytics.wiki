@@ -3,10 +3,11 @@
 
 First check if you already have a recent version of Python by opening a command prompt and running 'python --version'. If you get an unknown command response, or a Python version less than 3.7.6, then you need to continue with the installation.
 
+Note to MacOS users. You
 1. Download Python [Windows](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe) or [MacOS](https://www.python.org/)
 1. Open download location can double-click on the downloaded program.
-1. Windows: Tick the "Add Python to PATH" checkbox, and select "Install Now"
-1. Check the installation by opening a **new** terminal window and run 'python --version'
+1. **Windows**: Tick the "Add Python to PATH" checkbox, and select "Install Now"
+1. Check the installation by opening a **new** terminal window and run 'python --version'. **MacOS**:
 1. Run `pip install pipenv' in the terminal window.
 
 ### Install Git
