@@ -1,0 +1,17 @@
+
+### Install Python
+
+First check if you already have a recent version of Python by opening a command prompt and running 'python --version'. If you get an unknown command response, or a Python version less than 3.7.6, then you need to continue with the installation.
+
+1. Download Python [Python 3.7.6 64bit](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe)
+1. Open download location can double-click on the `python-3.7.6-amd64.exe`
+1. Tick the "Add Python to PATH" checkbox, and select "Install Now"
+
+### Install Git
+
+Git is the tool used to download the project source code. The code can be downloaded without the git client by visiting the WeStAc Github page, but it is easier to use the client CLI, especially since you can use the client to download updated code without the need of a new install.
+
+1. https://git-scm.com/downloads
+1. Download installer for your operating system
+
+
