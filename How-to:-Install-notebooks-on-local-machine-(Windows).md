@@ -13,6 +13,8 @@ Git is the tool used to download the project source code. The code can be downlo
 
 1. https://git-scm.com/downloads
 1. Download installer for your operating system e.g. [Windows](https://github.com/git-for-windows/git/releases/download/v2.25.1.windows.1/Git-2.25.1-64-bit.exe)
-1. Open your download folder and 
+1. Open your download folder (just Accept EULA and press next...)
+
+
 
 
