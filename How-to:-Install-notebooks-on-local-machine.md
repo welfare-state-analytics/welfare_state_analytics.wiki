@@ -18,11 +18,9 @@ Install `pipenv` in the terminal window:
 
 ### Install Git
 
-Git is the tool used to download the project source code. The code can be downloaded without the git client by visiting the WeStAc Github page, but it is easier to use the client CLI, especially since you can use the client to download updated code without the need of a new install.
+Git is the tool used to download the project source code. The code can be downloaded without the git client by visiting the WeStAc Github page, but it is easier to use the client CLI, especially since you can use the client to download updated versions of the source code without the need of a new installation.
 
-1. https://git-scm.com/downloads
-1. Download installer for your operating system e.g. [Windows](https://github.com/git-for-windows/git/releases/download/v2.25.1.windows.1/Git-2.25.1-64-bit.exe)
-1. Open your download folder (just Accept EULA and press next, next, next, ...)
+Download and run the `git` installer (use default settings) for your platform from [this link](https://git-scm.com/downloads).
 
 ### Install Node and npm
 
