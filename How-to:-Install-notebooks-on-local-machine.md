@@ -39,13 +39,3 @@ Use `git`to download the latest source code for WeStAc. First decide where to pu
 1. Run `cd welfare_state_analytics`
 1. Run `pipenv install`
 
-
-
-As an alternative you can install Node using `HomeBrew`.
-1. Install `HomeBrew`:
-```sh
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-2. Install `Node`:
-```sh
-brew install node
