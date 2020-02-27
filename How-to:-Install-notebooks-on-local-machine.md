@@ -1,5 +1,5 @@
 
-### Install Python & Pipenv
+### Install Python
 
 First check if you already have a recent version of Python by opening a command prompt and running `python --version` (possibly `python3 --version` on MacOS). If you get an unknown command response, or a Python version less than 3.7.6, then you need to proceed with the Python installation.
 
@@ -7,9 +7,12 @@ First check if you already have a recent version of Python by opening a command 
 1. If the program is not automatically executed, then you need to open download folder and execute/install on the downloaded file.
 1. **Windows only**: Tick the "Add Python to PATH" checkbox, and select "Install Now"
 1. Check the installation by opening a **new** terminal window.
-  - **Windows**: Run `python --version`
-  - **MacOS**: Run `python3 --version`
-1. Install `pipenv` in the terminal window:
+  - **Windows**: `python --version`
+  - **MacOS**: `python3 --version`
+
+### Install Pipenv
+
+Install `pipenv` in the terminal window:
   - **Windows**: `pip install pipenv`
   - **MacOS**: `pip3 install pipenv`
 
