@@ -5,7 +5,7 @@ First check if you already have a recent version of Python by opening a command 
 
 1. Download Python for [Windows](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe) or [MacOS](https://www.python.org/)
 1. If the program is not automatically executed, then you need to open download folder and execute/install on the downloaded file.
-1. **Windows only**: Tick the "Add Python to PATH" checkbox, and select "Install Now"
+1. Windows only: Tick the "Add Python to PATH" checkbox, and select "Install Now"
 1. Check the installation by opening a **new** terminal window.
    * Windows: `python --version`
    * MacOS: `python3 --version`
@@ -13,8 +13,8 @@ First check if you already have a recent version of Python by opening a command 
 ### Install Pipenv
 
 Install `pipenv` in the terminal window:
-  - **Windows**: `pip install pipenv`
-  - **MacOS**: `pip3 install pipenv`
+   * Windows: `pip install pipenv`
+   * MacOS: `pip3 install pipenv`
 
 ### Install Git
 
@@ -22,7 +22,7 @@ Git is the tool used to download the project source code. The code can be downlo
 
 1. https://git-scm.com/downloads
 1. Download installer for your operating system e.g. [Windows](https://github.com/git-for-windows/git/releases/download/v2.25.1.windows.1/Git-2.25.1-64-bit.exe)
-1. Open your download folder (just Accept EULA and press next...)
+1. Open your download folder (just Accept EULA and press next, next, next, ...)
 
 ### Install Node and npm
 
@@ -46,10 +46,10 @@ Use `git`to download the latest source code for WeStAc. First decide where to pu
 
 1. Open a terminal (command prompt)
 1. Go to the `welfare_state_analytics` folder:
-  - **MacOS**: `cd ~/Documents/source/welfare_state_analytics`
-  - **Windows**: `cd %HOMEPATH%\Documents\source\welfare_state_analytics`
+   * MacOS: `cd ~/Documents/source/welfare_state_analytics`
+   * Windows: `cd %HOMEPATH%\Documents\source\welfare_state_analytics`
 1. Run `pipenv shell`
-1. Run 'jupyter lab .`
+1. Run `jupyter lab .`
 
 ### Archived instructions:
 On MacOS, you can as an alternative you can install Node using `HomeBrew`.
