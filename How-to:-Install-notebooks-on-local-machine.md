@@ -3,7 +3,7 @@
 
 First check if you already have a recent version of Python by opening a command prompt and running `python --version` (possibly `python3 --version` on MacOS). If you get an unknown command response, or a Python version less than 3.7.6, then you need to continue with the installation.
 
-1. Download Python [Windows](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe) or [MacOS](https://www.python.org/)
+1. Download Python for [Windows](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe) or [MacOS](https://www.python.org/)
 1. If the program is not automatically executed, then you need to open download folder and execute/install on the downloaded file.
 1. **Windows only**: Tick the "Add Python to PATH" checkbox, and select "Install Now"
 1. Check the installation by opening a **new** terminal window.
@@ -40,9 +40,9 @@ Simply download and run the [Windows installer](https://nodejs.org/dist/v12.16.1
 
 ### Install WeStAc
 
-Use `git`to download the latest source code for WeStAc. First decide where to put the code, it can be any folder on your system where you have read-write access. On Windows, you can for instance create a sub-folder `source` in your `Documents `folder. This folder is called SOURCE in the instruction below.
+Use `git`to download the latest source code for WeStAc. First decide where to put the code, it can be any folder on your system where you have read-write access. On Windows, you can for instance create a sub-folder `source` in your `Documents `folder. This folder is called `source` in the instruction below.
 
-1. Open a terminal in the SOURCE folder.
+1. Open a terminal and change directory (`cd` command) to folder `source`:
 1. Run `git clone https://github.com/humlab/welfare_state_analytics.git'
 1. Run `cd welfare_state_analytics`
 1. Run `pipenv install`
