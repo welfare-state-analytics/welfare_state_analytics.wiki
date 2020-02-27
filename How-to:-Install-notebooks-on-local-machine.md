@@ -26,9 +26,13 @@ Git is the tool used to download the project source code. The code can be downlo
 #### MacOS
 You can download and install the [MacOS package](https://nodejs.org/dist/v12.16.1/node-v12.16.1.pkg) from the nodejs.org web site.
 
-As an alternative you can install Node using `HomeBrew`:
+As an alternative you can install Node using `HomeBrew`.
+1. Install `HomeBrew`:
 ```sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+2. Install `Node`:
+```sh
 brew install node
 ```
 #### Windows
