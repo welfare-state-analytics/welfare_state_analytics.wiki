@@ -25,7 +25,7 @@ Git is the tool used to download the project source code. The code can be downlo
 
 #### MacOS
 
-1. Paste and run this into a MacOS terminal prompt:
+1. First install `brew` by pasting and running this command into a MacOS terminal prompt:
 ```sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
