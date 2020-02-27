@@ -23,8 +23,15 @@ Git is the tool used to download the project source code. The code can be downlo
 
 ### Install Node and npm
 
-1. Download and run Node installer from [nodejs.org](https://nodejs.org/en/download/) ([Windows Link](https://nodejs.org/dist/v12.16.1/node-v12.16.1-x64.msi) or [MacOS Link](https://nodejs.org/dist/v12.16.1/node-v12.16.1.pkg))
+#### MacOS
 
+1. Paste and run this into a MacOS terminal prompt:
+```sh
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+and run Node installer from [nodejs.org](https://nodejs.org/en/download/) ([Windows Link](https://nodejs.org/dist/v12.16.1/node-v12.16.1-x64.msi) or [MacOS Link](https://nodejs.org/dist/v12.16.1/node-v12.16.1.pkg))
+
+#### Windows
 
 ### Install WeStAc
 
