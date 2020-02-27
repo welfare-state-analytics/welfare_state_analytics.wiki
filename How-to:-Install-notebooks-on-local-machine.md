@@ -24,16 +24,8 @@ Git is the tool used to download the project source code. The code can be downlo
 ### Install Node and npm
 
 #### MacOS
-You can download and install the [MacOS package](https://nodejs.org/dist/v12.16.1/node-v12.16.1.pkg) from the nodejs.org web site.
+You can download and install (double-click) the [MacOS package](https://nodejs.org/dist/v12.16.1/node-v12.16.1.pkg) from the nodejs.org web site.
 
-As an alternative you can install Node using `HomeBrew`.
-1. Install `HomeBrew`:
-```sh
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-2. Install `Node`:
-```sh
-brew install node
 ```
 #### Windows
 Simply download and run the [Windows installer](https://nodejs.org/dist/v12.16.1/node-v12.16.1-x64.msi) from the nodejs.org web site.
@@ -49,3 +41,11 @@ Use `git`to download the latest source code for WeStAc. First decide where to pu
 
 
 
+As an alternative you can install Node using `HomeBrew`.
+1. Install `HomeBrew`:
+```sh
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+2. Install `Node`:
+```sh
+brew install node
