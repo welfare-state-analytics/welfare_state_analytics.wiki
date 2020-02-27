@@ -1,7 +1,7 @@
 
 ### Install Python & Pipenv
 
-First check if you already have a recent version of Python by opening a command prompt and running 'python --version' (possibly 'python3 --version' on MacOS). If you get an unknown command response, or a Python version less than 3.7.6, then you need to continue with the installation.
+First check if you already have a recent version of Python by opening a command prompt and running `python --version` (possibly `python3 --version` on MacOS). If you get an unknown command response, or a Python version less than 3.7.6, then you need to continue with the installation.
 
 1. Download Python [Windows](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe) or [MacOS](https://www.python.org/)
 1. If the program is not automatically executed, then you need to open download folder and execute/install on the downloaded file.
@@ -10,7 +10,7 @@ First check if you already have a recent version of Python by opening a command 
   - **Windows**: Run `python --version`
   - **MacOS**: Run `python3 --version`
 1. Install `pipenv` in the terminal window:
-  - **Windows**: `pip install pipenv'
+  - **Windows**: `pip install pipenv`
   - **MacOS**: `pip3 install pipenv`
 
 ### Install Git
