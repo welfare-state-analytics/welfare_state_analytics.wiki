@@ -25,13 +25,19 @@ Git is the tool used to download the project source code. The code can be downlo
 
 #### MacOS
 
-1. First install `brew` by pasting and running this command into a MacOS terminal prompt:
+1. First install `HomeBrew` by pasting and running this command into a MacOS terminal prompt:
 ```sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-and run Node installer from [nodejs.org](https://nodejs.org/en/download/) ([Windows Link](https://nodejs.org/dist/v12.16.1/node-v12.16.1-x64.msi) or [MacOS Link](https://nodejs.org/dist/v12.16.1/node-v12.16.1.pkg))
+1. Install `Node` and `npm` using `HomeBrew`:
+```sh
+brew install node
+```
+
+As an alternative you can download and install the [MacOS package](https://nodejs.org/dist/v12.16.1/node-v12.16.1.pkg) from the nodejs.org web site.
 
 #### Windows
+1. Simply download and run the [Windows](https://nodejs.org/dist/v12.16.1/node-v12.16.1-x64.msi) installer from the nodejs.org web site.
 
 ### Install WeStAc
 
