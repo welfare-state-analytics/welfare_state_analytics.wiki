@@ -7,8 +7,8 @@ First check if you already have a recent version of Python by opening a command 
 1. If the program is not automatically executed, then you need to open download folder and execute/install on the downloaded file.
 1. **Windows only**: Tick the "Add Python to PATH" checkbox, and select "Install Now"
 1. Check the installation by opening a **new** terminal window.
-  - - Windows: `python --version`
-  - - MacOS: `python3 --version`
+  -- Windows: `python --version`
+  -- MacOS: `python3 --version`
 
 ### Install Pipenv
 
