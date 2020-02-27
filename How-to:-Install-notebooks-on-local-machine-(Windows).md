@@ -17,6 +17,14 @@ Git is the tool used to download the project source code. The code can be downlo
 1. Download installer for your operating system e.g. [Windows](https://github.com/git-for-windows/git/releases/download/v2.25.1.windows.1/Git-2.25.1-64-bit.exe)
 1. Open your download folder (just Accept EULA and press next...)
 
+### Install WeStAc
+
+Use `git`to download the latest source code for WeStAc. First decide where to put the code, it can be any folder on your system where you have read-write access. On Windows, you can for instance create a sub-folder `source` in your `Documents `folder. This folder is called SOURCE in the instruction below.
+
+1. Open a terminal in the SOURCE folder.
+1. Run `git clone https://github.com/humlab/welfare_state_analytics.git'
+1. Run `cd welfare_state_analytics`
+1. Run `pipenv install`
 
 
 
