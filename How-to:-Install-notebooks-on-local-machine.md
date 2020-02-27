@@ -52,11 +52,9 @@ Use `git`to download the latest source code for WeStAc. First decide where to pu
 1. Run `jupyter lab .`
 
 ### Archived instructions:
-On MacOS, you can as an alternative you can install Node using `HomeBrew`.
-1. Install `HomeBrew`:
+On MacOS, you can also install Node using `HomeBrew`:
 ```sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-2. Install `Node`:
-```sh
-brew install node
+Then run `brew install node` in the terminal window to install `Node`.
+
