@@ -6,11 +6,11 @@ First check if you already have a recent version of Python by opening a command 
 1. Download Python for [Windows](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe) or [MacOS](https://www.python.org/)
 1. If the program is not automatically executed, then you need to open download folder and execute/install on the downloaded file.
 1. Windows only: Tick the "Add Python to PATH" checkbox, and select "Install Now"
-1. Check the installation by running `python --version` (use `python3 --version` for MacOS) in a **new** terminal window.
+1. Check the installation by running `python --version` (`python3 --version` for MacOS) in a **new** terminal window.
 
 ### Install Pipenv
 
-Run `pip install pipenv` (use `pip3 install pipenv` for MacOS) in the terminal window:
+Run `pip install pipenv` (`pip3 install pipenv` for MacOS) in the terminal window:
 
 ### Install Git
 
