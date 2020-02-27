@@ -10,7 +10,10 @@ Note to MacOS users. You
 1. Check the installation by opening a **new** terminal window.
   - **Windows**: Run `python --version`
   - **MacOS**: Run `python3 --version`
-1. Run `pip install pipenv' (Windows) or `pip3 install pipenv` (MacOS) in the terminal window.
+1. Install `pipenv` in the terminal window:
+  - **Windows**: `pip install pipenv'
+  - **MacOS**: `pip3 install pipenv`
+
 
 Note to MacOS users: If 'python --version' return a `2.7` version, then try `python3 --version` instead
 ### Install Git
