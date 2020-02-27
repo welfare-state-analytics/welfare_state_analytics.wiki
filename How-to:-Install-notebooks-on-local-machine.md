@@ -41,12 +41,10 @@ Use `git`to download the latest source code for WeStAc. First decide where to pu
 
 ### Run WeStAc in Jupyter Lab
 
-1. Open a terminal
+1. Open a terminal (command prompt)
 1. Go to the `welfare_state_analytics` folder:
-```sh
-MacOS: cd ~/Documents/source/welfare_state_analytics
-Windows: cd %HOMEPATH%\Documents\source\welfare_state_analytics
-```
+  - **MacOS**: `cd ~/Documents/source/welfare_state_analytics`
+  - **Windows**: `cd %HOMEPATH%\Documents\source\welfare_state_analytics`
 1. Run `pipenv shell`
 1. Run 'jupyter lab .`
 
