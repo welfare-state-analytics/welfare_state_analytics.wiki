@@ -14,6 +14,12 @@ Git is the tool used to download the project source code. The code can be downlo
 
 Download and run the `git` installer (use default settings) for your platform from [this link](https://git-scm.com/downloads).
 
+### Install Xcode (MacOS)
+
+```bash
+xcode-select --install
+```
+
 ### Install Node
 
 #### MacOS
