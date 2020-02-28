@@ -37,9 +37,9 @@ jupyter lab build
 ```
 ### Run WeStAc in Jupyter Lab
 
-1. Open a terminal (command prompt)
-1. Go to the `welfare_state_analytics` folder:
-   * MacOS: `cd ~/Documents/source/welfare_state_analytics`
-   * Windows: `cd %HOMEPATH%\Documents\source\welfare_state_analytics`
-1. Run `pipenv shell`
-1. Run `jupyter lab .`
+Open a terminal and run the following commands:
+```bash
+cd "your-source-folder"/welfare_state_analytics
+pipenv shell
+jupyter lab .
+```
