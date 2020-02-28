@@ -28,14 +28,18 @@ Simply download and run the [Windows installer](https://nodejs.org/dist/v12.16.1
 
 ### Install WeStAc
 
-Use `git`to download the latest source code for WeStAc. First decide where to put the code, it can be any folder on your system where you have read-write access. On Windows, you can for instance create a sub-folder `source` in your `Documents `folder. This folder is called `source` in the instruction below.
+Use `git`to download the latest source code for WeStAc. First decide where to put the code, it can be any folder on your system where you have read-write access. On Windows, you can for instance create a sub-folder `source` in your `Documents` folder. This folder is called `source` in the instruction below.
 
-1. Open a terminal and change directory (`cd` command) to folder `source`:
-1. Run `git clone https://github.com/humlab/welfare_state_analytics.git'
-1. Run `cd welfare_state_analytics`
-1. Run `pipenv install`
-1. Run 'jupyter lab build`
+Open a terminal and change directory to folder `source` and run the following commands:
 
+```bash
+cd "your-source-folder"
+git clone https://github.com/humlab/welfare_state_analytics.git
+cd welfare_state_analytics
+pipenv install
+jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyterlab_bokeh
+jupyter lab build
+```
 ### Run WeStAc in Jupyter Lab
 
 1. Open a terminal (command prompt)
@@ -44,11 +48,3 @@ Use `git`to download the latest source code for WeStAc. First decide where to pu
    * Windows: `cd %HOMEPATH%\Documents\source\welfare_state_analytics`
 1. Run `pipenv shell`
 1. Run `jupyter lab .`
-
-### Archived instructions:
-On MacOS, you can also install Node using `HomeBrew`:
-```sh
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-Then run `brew install node` in the terminal window to install `Node`.
-
