@@ -1,16 +1,13 @@
+Note to MacOS users! Please replace `python` and `pip` with `python3` and `pip3` in the instructions below.
 
 ### Install Python
 
-First check if you already have a recent version of Python by opening a command prompt and running `python --version` (possibly `python3 --version` on MacOS). If you get an unknown command response, or a Python version less than 3.7.6, then you need to proceed with the Python installation.
+First check if you already have a recent version of Python by opening a command prompt and running `python --version`. If you get an unknown command response, or a Python version less than 3.7.6, then you need to proceed with the Python installation.
 
 1. Download Python for [Windows](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe) or [MacOS](https://www.python.org/)
-1. If the program is not automatically executed, then you need to open download folder and execute/install on the downloaded file.
-1. Windows only: Tick the "Add Python to PATH" checkbox, and select "Install Now"
-1. Check the installation by running `python --version` (`python3 --version` for MacOS) in a **new** terminal window.
-
-### Install Pipenv
-
-Run `pip install pipenv` (`pip3 install pipenv` for MacOS) in the terminal window:
+1. If the program is not automatically executed, then you need to open the download folder and execute the downloaded file. 
+1. Windows: Tick the "Add Python to PATH" checkbox, and select "Install Now"
+1. Check the installation by running `python --version` in a **new** terminal window.
 
 ### Install Git
 
@@ -18,7 +15,7 @@ Git is the tool used to download the project source code. The code can be downlo
 
 Download and run the `git` installer (use default settings) for your platform from [this link](https://git-scm.com/downloads).
 
-### Install Node and npm
+### Install Node
 
 #### MacOS
 You can download and install (double-click) the [MacOS package](https://nodejs.org/dist/v12.16.1/node-v12.16.1.pkg) from the nodejs.org web site.
@@ -28,14 +25,13 @@ Simply download and run the [Windows installer](https://nodejs.org/dist/v12.16.1
 
 ### Install WeStAc
 
-Use `git`to download the latest source code for WeStAc. First decide where to put the code, it can be any folder on your system where you have read-write access. On Windows, you can for instance create a sub-folder `source` in your `Documents` folder. This folder is called `source` in the instruction below.
-
-Open a terminal and change directory to folder `source` and run the following commands:
+First you need to decide where to put the WeStAc source code, it can be any folder on your system where you have read-write access. On Windows, you can for instance create a sub-folder `source` in your `Documents` folder. To install WeStAc you should open a command terminal, change directory to the selected folder and run the following commands:
 
 ```bash
 cd "your-source-folder"
 git clone https://github.com/humlab/welfare_state_analytics.git
 cd welfare_state_analytics
+pip install pipenv
 pipenv install
 jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyterlab_bokeh
 jupyter lab build
