@@ -1,13 +1,12 @@
-Note to MacOS users! Please replace `python` and `pip` with `python3` and `pip3` in the instructions below.
+Note to MacOS users! Please replace any occurrence of the commands `python` and `pip` with `python3` and `pip3` in the instructions below.
 
 ### Install Python
 
 First check if you already have a recent version of Python by opening a command prompt and running `python --version`. If you get an unknown command response, or a Python version less than 3.7.6, then you need to proceed with the Python installation.
 
-1. Download Python for [Windows](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe) or [MacOS](https://www.python.org/)
-1. If the program is not automatically executed, then you need to open the download folder and execute the downloaded file. 
-1. Windows: Tick the "Add Python to PATH" checkbox, and select "Install Now"
-1. Check the installation by running `python --version` in a **new** terminal window.
+Download and execute the Python installer for [Windows](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe) or [MacOS](https://www.python.org/). If the installer isn't executed automatically, then you need to double-click the downloaded file. Just follow the instructions using default settings. Note! On Windows you tick the "Add Python to PATH" checkbox.
+
+You can check the installation by running `python --version` in a **new** terminal window.
 
 ### Install Git
 
