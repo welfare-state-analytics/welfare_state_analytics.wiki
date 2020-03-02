@@ -16,11 +16,7 @@ Download and run the `git` installer (use default settings) for your platform fr
 
 ### Additional MacOS Installs
 
-Install XCode:
-```bash
-xcode-select --install
-```
-Install required certificates by running (i.e. double-click) the `Install Certificates.command` program found in your `Applications/Python 3.7` folder. 
+Install XCode by running `xcode-select --install` in a terminal. Also install required certificates by running (i.e. double-click) the `Install Certificates.command` program found in your `Applications/Python 3.7` folder. 
 
 ### Install Node
 
