@@ -39,6 +39,10 @@ pipenv install
 jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyterlab_bokeh
 jupyter lab build
 ```
+On MacOS you also need to the Appnope package:
+```bash
+pip install appnope
+````
 ### Run WeStAc in Jupyter Lab
 
 Open a terminal and run the following commands:
