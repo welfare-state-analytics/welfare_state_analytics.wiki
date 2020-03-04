@@ -52,4 +52,4 @@ pipenv shell
 jupyter lab .
 ```
 ### Fancy Looking Tables
-To get `beakerx`'s feature-rich tables you must have Java installed on your system. You can run `java -version` to find out if you already have `java` installed on your system. You can for instance download AOpenJDK from https://adoptopenjdk.net/installation.html. 
+To get `beakerx`'s feature-rich tables you must have Java installed on your system. You can run `java -version` to find out if you already have `java` installed on your system. You can for instance download AOpenJDK from https://adoptopenjdk.net/installation.html. [MacOS](https://adoptopenjdk.net/installation.html#x64_mac-jre) or [Windows](https://adoptopenjdk.net/installation.html#x64_win-jre).
