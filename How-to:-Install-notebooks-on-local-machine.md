@@ -36,7 +36,7 @@ git clone https://github.com/humlab/welfare_state_analytics.git
 cd welfare_state_analytics
 pip install pipenv
 pipenv install
-jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyterlab_bokeh
+jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyterlab_bokeh beakerx-jupyterlab
 jupyter lab build
 ```
 On MacOS you also need to the Appnope package:
@@ -51,3 +51,5 @@ cd "your-source-folder"/welfare_state_analytics
 pipenv shell
 jupyter lab .
 ```
+### Fancy Looking Tables
+To get `beakerx`'s feature-rich tables you must have Java installed on your system. You can run `java -version` to find out if you already have `java` installed on your system. You can for instance download AOpenJDK from https://adoptopenjdk.net/installation.html. 
