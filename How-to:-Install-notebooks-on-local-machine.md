@@ -36,20 +36,12 @@ git clone https://github.com/humlab/welfare_state_analytics.git
 cd welfare_state_analytics
 pip install pipenv
 pipenv install
+pipenv shell
 jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyterlab_bokeh beakerx-jupyterlab
 jupyter lab build
 ```
 
-If install fails you can try this:
-```bash
-pipenv shell
-pip install numpy
-```
 
-On MacOS you also need to the Appnope package:
-```bash
-pip install appnope
-````
 ### Run WeStAc in Jupyter Lab
 
 Open a terminal and run the following commands:
