@@ -40,6 +40,7 @@ jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyterlab_boke
 jupyter lab build
 ```
 
+If install fails you can try this:
 ```bash
 pipenv shell
 pip install numpy
