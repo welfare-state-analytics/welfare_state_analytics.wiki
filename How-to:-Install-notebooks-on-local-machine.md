@@ -37,7 +37,7 @@ cd welfare_state_analytics
 pip install pipenv
 pipenv install
 pipenv shell
-jupyter labextension install @jupyter-widgets/jupyterlab-manager @bokeh/jupyter_bokeh beakerx-jupyterlab
+jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyterlab_bokeh beakerx-jupyterlab
 jupyter lab build
 ```
 
