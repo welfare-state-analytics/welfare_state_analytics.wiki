@@ -39,6 +39,12 @@ pipenv install
 jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyterlab_bokeh beakerx-jupyterlab
 jupyter lab build
 ```
+
+```bash
+pipenv shell
+pip install numpy
+```
+
 On MacOS you also need to the Appnope package:
 ```bash
 pip install appnope
